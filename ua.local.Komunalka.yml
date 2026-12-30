@@ -1,0 +1,26 @@
+app-id: ua.local.Komunalka
+runtime: org.gnome.Platform
+runtime-version: '49'
+sdk: org.gnome.Sdk
+command: komunalka
+
+finish-args:
+  - --share=ipc
+  - --socket=wayland
+  - --socket=fallback-x11
+  - --device=dri
+
+modules:
+  - name: komunalka
+    buildsystem: simple
+    build-commands:
+      - install -Dm755 komunalka.py /app/bin/komunalka
+      - install -Dm644 ua.local.Komunalka.desktop /app/share/applications/ua.local.Komunalka.desktop
+      - install -Dm644 ua.local.Komunalka.svg /app/share/icons/hicolor/scalable/apps/ua.local.Komunalka.svg
+    sources:
+      - type: file
+        path: komunalka.py
+      - type: file
+        path: ua.local.Komunalka.desktop
+      - type: file
+        path: ua.local.Komunalka.svg

@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=Коммуналка
+Comment=Учёт показаний счётчиков и коммунальных платежей
+Exec=komunalka
+Icon=ua.local.Komunalka
+Terminal=false
+Type=Application
+Categories=Utility;Office;
