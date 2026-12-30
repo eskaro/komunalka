@@ -6,7 +6,8 @@
 ```bash
 flatpak remote-add --if-not-exists --user flathub https://flathub.org/repo/flathub.flatpakrepo
 flatpak install --user -y flathub org.gnome.Platform//49
-flatpak install --user ./komunalka.flatpak
+# файл из Release переименуйте в komunalka.flatpak (или укажите полное имя)
+flatpak install --user ./ua.local.Komunalka-v0.1.0-x86_64.flatpak
 flatpak run ua.local.Komunalka
 ```
 Данные хранятся в `~/.local/share/ua.local.Komunalka/komunalka.db` (в Flatpak: `~/.var/app/ua.local.Komunalka/data/`).
